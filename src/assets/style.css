@@ -47,9 +47,48 @@ body {
 
 .shorty__footer {
     margin-top: 2rem;
+    font-size: 0.8rem;
+    color: #64748b;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.shorty__footer-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.shorty__footer-link {
+    color: var(--text-secondary);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    transition: color 0.2s ease;
+}
+
+.shorty__footer-link:hover {
+    color: #a5b4fc;
+}
+
+.shorty__github-icon {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.shorty__footer-separator {
+    color: #475569;
+}
+
+.shorty__footer-copy {
     font-size: 0.75rem;
     color: #4b5563;
-    text-align: center;
 }
 
 /* Card Component */
@@ -103,6 +142,47 @@ body {
     color: var(--text-secondary);
     font-size: 0.95rem;
     font-weight: 400;
+}
+
+.card__link-wrapper {
+    margin-top: 0.75rem;
+    display: flex;
+    justify-content: center;
+}
+
+.card__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    font-size: 0.825rem;
+    font-weight: 500;
+    color: var(--text-secondary);
+    text-decoration: none;
+    padding: 0.35rem 0.85rem;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 9999px;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card__link:hover {
+    color: #a5b4fc;
+    background: rgba(99, 102, 241, 0.12);
+    border-color: rgba(99, 102, 241, 0.35);
+    box-shadow: 0 0 16px rgba(99, 102, 241, 0.2);
+    transform: translateY(-1px);
+}
+
+.card__link:active {
+    transform: translateY(0);
+}
+
+.card__github-icon {
+    display: inline-block;
+    vertical-align: middle;
+    flex-shrink: 0;
 }
 
 /* Form Component */
