@@ -3,6 +3,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { Server } from './Infrastructure/Server.js';
 import { AssetsRoute } from './Presentation/routes/AssetsRoute.js';
+import { RobotsRoute } from './Presentation/routes/RobotsRoute.js';
 import { HomeRoute } from './Presentation/routes/HomeRoute.js';
 import Sqlite3 from './Infrastructure/Sqlite3.js';
 import { ShortyRoute } from './Presentation/routes/api/ShortyRoute.js';
@@ -40,6 +41,7 @@ const homeRoute = new HomeRoute(indexHtmlContent);
 
 const server = new Server(db, firewall);
 server.addRoute(AssetsRoute.routeMethod, AssetsRoute.routePath, AssetsRoute.handle);
+server.addRoute(RobotsRoute.routeMethod, RobotsRoute.routePath, RobotsRoute.handle);
 server.addRoute(ShortyRoute.routeMethod, ShortyRoute.routePath, shortyRoute.handle.bind(shortyRoute));
 server.addRoute(CodeRoute.routeMethod, CodeRoute.routePath, codeRoute.handle.bind(codeRoute));
 server.addRoute(HomeRoute.routeMethod, HomeRoute.routePath, homeRoute.handle.bind(homeRoute));
